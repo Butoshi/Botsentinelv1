@@ -1,0 +1,102 @@
+# ===== SENSITIVE FILES - NEVER COMMIT =====
+.env
+.env.local
+.env.production
+*.db
+*.sqlite
+*.sqlite3
+wallet_keys.json
+private_keys.txt
+secrets.json
+
+# ===== PYTHON =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# ===== LOGS =====
+*.log
+logs/
+*.log.*
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ===== OS =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===== TEMP FILES =====
+*.tmp
+*.temp
+*.bak
+*.backup
+~$*
+
+# ===== JUPYTER =====
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ===== TESTING =====
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ===== LOCAL CONFIG =====
+config.local.json
+settings.local.json
+.claude/
+
+# ===== BOT DATA (user specific) =====
+bot_data.json
+bot_data2.json
+bot_data_backup*.json
+bot_data_temp.json
+adaptive_params.json
+trading_history.json
+dashboard_data.json
+*.csv
+
+# ===== NOTE =====
+# AI models (.pkl, .joblib) ARE included in the repo
+# They are required for the trading bot predictions
+analyze_early_entry.py
+nul
